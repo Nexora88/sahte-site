@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}Sipariş #{{order.id}}{% endblock %}{% block content %}<section class="panel"><p class="eyebrow">ORDER DETAIL</p><h1>Sipariş #{{order.id}}</h1><p>Ürün: {{order.item}}</p><p>Tutar: {{order.total}} ₺</p><p>Durum: {{order.status}}</p><small>Bu kayıt tamamen kurgusaldır.</small></section>{% endblock %}
